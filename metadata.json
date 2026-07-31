@@ -1,0 +1,6 @@
+{
+  "name": "Kenz Bakery",
+  "description": "Artisan bakery web app for browsing menu, placing & customizing orders, rating items, and booking bulk or catering orders with English & Arabic RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
